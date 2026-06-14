@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Pet Health & Breed Discovery",
+    "slug": "pet-health-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F8FAFC"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to take photos of your pet for breed identification and health scans.",
+        "NSPhotoLibraryUsageDescription": "Used to choose photos of your pet for breed identification and health scans."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F8FAFC"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
